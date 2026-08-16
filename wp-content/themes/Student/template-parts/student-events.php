@@ -1,11 +1,11 @@
 <?php
 $pid    = get_the_ID();
-$title  = student_landing_get_field('student_events_title', $pid, 'Want to know more information about our internship?');
-$intro  = student_landing_get_field('student_events_intro', $pid, 'Student will be attending the below university career fairs.');
+$title  = student_landing_get_field('student_events_title', $pid, 'A solution for every idea');
+$intro  = student_landing_get_field('student_events_intro', $pid, 'Start small, scale easily, and pay only for what your project needs.');
 $events = student_landing_list('student_events', student_landing_default_events(), $pid);
 ?>
 
-<section class="student-section student-events" id="student-events">
+<section class="student-section student-events" id="student-solutions">
 	<div class="student-container student-events__inner">
 		<header class="student-section-heading">
 			<h2><?php echo esc_html($title); ?></h2>

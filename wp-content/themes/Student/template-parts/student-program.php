@@ -1,11 +1,11 @@
 <?php
 $pid            = get_the_ID();
-$title          = student_landing_get_field('student_program_title', $pid, 'About the internship program');
-$intro          = student_landing_get_field('student_program_intro', $pid, 'As an intern, you will join one of our teams and collaborate closely with a mentor.');
+$title          = student_landing_get_field('student_program_title', $pid, 'Build faster with the power of AI');
+$intro          = student_landing_get_field('student_program_intro', $pid, 'Describe your idea, let AI create the first version, then customize every detail with an intuitive drag-and-drop editor.');
 $image          = student_landing_get_field('student_program_image', $pid, null);
-$image_url      = student_landing_image_url($image, student_landing_default_image('student-program.png'));
+$image_url      = student_landing_image_url($image, student_landing_default_image('hostinger-builder.png'));
 $image_alt      = student_landing_image_alt($image, $title);
-$benefits_title = student_landing_get_field('student_benefits_title', $pid, 'What you will get along the way');
+$benefits_title = student_landing_get_field('student_benefits_title', $pid, 'One platform. Every tool you need.');
 $benefits       = student_landing_list('student_program_benefits', student_landing_default_benefits(), $pid);
 ?>
 

@@ -1,7 +1,7 @@
 <?php
 $pid   = get_the_ID();
-$title = student_landing_get_field('student_journey_title', $pid, 'Your hiring journey');
-$intro = student_landing_get_field('student_journey_intro', $pid, 'Take the next step in your professional development and apply for the Student internship program today.');
+$title = student_landing_get_field('student_journey_title', $pid, 'Launch your website in 5 simple steps');
+$intro = student_landing_get_field('student_journey_intro', $pid, 'No technical experience required. Hostinger guides you from choosing a plan to welcoming your first visitors.');
 $steps = student_landing_list('student_journey_steps', student_landing_default_journey_steps(), $pid);
 ?>
 

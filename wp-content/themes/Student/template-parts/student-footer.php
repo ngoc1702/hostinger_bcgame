@@ -2,10 +2,10 @@
 $pid       = get_the_ID();
 $logo      = student_landing_get_field('student_footer_logo', $pid, null);
 $logo_url  = student_landing_image_url($logo);
-$logo_alt  = student_landing_image_alt($logo, 'Student Careers');
-$logo_text = student_landing_get_field('student_footer_logo_text', $pid, 'Student Careers');
+$logo_alt  = student_landing_image_alt($logo, 'Hostinger');
+$logo_text = student_landing_get_field('student_footer_logo_text', $pid, 'HOSTINGER');
 $socials   = student_landing_list('student_social_links', student_landing_default_socials(), $pid);
-$legal     = student_landing_get_field('student_footer_legal', $pid, 'Student is an equal opportunity employer.');
+$legal     = student_landing_get_field('student_footer_legal', $pid, 'Hostinger provides fast, secure, and easy-to-use web hosting for everyone. Prices and promotions may change. © 2004–2026 Hostinger.');
 ?>
 
 <footer class="student-footer">

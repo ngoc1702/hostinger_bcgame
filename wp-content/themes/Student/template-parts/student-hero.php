@@ -2,14 +2,14 @@
 $pid        = get_the_ID();
 $logo       = student_landing_get_field('student_header_logo', $pid, null);
 $logo_url   = student_landing_image_url($logo);
-$logo_alt   = student_landing_image_alt($logo, 'Student Careers');
-$logo_text  = student_landing_get_field('student_header_logo_text', $pid, 'Student Careers');
-$title      = student_landing_get_field('student_hero_title', $pid, 'Join the Student internship program in Cyprus and Uruguay');
-$intro      = student_landing_get_field('student_hero_intro', $pid, 'Looking for a career breakthrough? Our annual internship program promises growth and learning.');
-$button     = student_landing_get_field('student_hero_button_label', $pid, 'Positions closed');
-$button_url = student_landing_get_field('student_hero_button_url', $pid, '#student-journey');
+$logo_alt   = student_landing_image_alt($logo, 'Hostinger');
+$logo_text  = student_landing_get_field('student_header_logo_text', $pid, 'HOSTINGER');
+$title      = student_landing_get_field('student_hero_title', $pid, 'Your website, ready from day one');
+$intro      = student_landing_get_field('student_hero_intro', $pid, 'Free domain, email, and SSL included. Build with AI, WordPress, or an easy drag-and-drop builder — fast, secure, and supported 24/7.');
+$button     = student_landing_get_field('student_hero_button_label', $pid, 'View plans');
+$button_url = student_landing_get_field('student_hero_button_url', $pid, '#student-solutions');
 $image      = student_landing_get_field('student_hero_image', $pid, null);
-$image_url  = student_landing_image_url($image, student_landing_default_image('student-hero.png'));
+$image_url  = student_landing_image_url($image, student_landing_default_image('hostinger-hero.png'));
 $image_alt  = student_landing_image_alt($image, $title);
 ?>
 
@@ -26,8 +26,10 @@ $image_alt  = student_landing_image_alt($image, $title);
 
 	<div class="student-container student-hero__grid">
 		<div class="student-hero__copy">
+			<span class="student-hero__eyebrow">WEB HOSTING TRUSTED BY MORE THAN 5 MILLION USERS</span>
 			<h1><?php echo esc_html($title); ?></h1>
 			<p><?php echo esc_html($intro); ?></p>
+			<div class="student-hero__price"><small>From only</small><strong>38,900 VND</strong><span>/month</span></div>
 			<?php if ($button) : ?>
 				<a class="student-button" href="<?php echo esc_url($button_url); ?>">
 					<?php echo esc_html($button); ?>

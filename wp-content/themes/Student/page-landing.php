@@ -1,6 +1,6 @@
 <?php
 /*
-Template Name: Student Landing
+Template Name: Hostinger Landing
 */
 
 add_filter( 'genesis_site_layout', 'caia_landing_layout' );

@@ -1,7 +1,7 @@
 <?php
 $pid   = get_the_ID();
-$title = student_landing_get_field('student_about_title', $pid, 'About Student');
-$intro = student_landing_get_field('student_about_intro', $pid, 'Student is the place for global teamwork, incredible leadership, a learning culture, and constant development.');
+$title = student_landing_get_field('student_about_title', $pid, 'Everything you need to succeed online');
+$intro = student_landing_get_field('student_about_intro', $pid, 'From your first idea to a growing website, Hostinger makes every step simple.');
 $cards = student_landing_list('student_about_cards', student_landing_default_about_cards(), $pid);
 ?>
 

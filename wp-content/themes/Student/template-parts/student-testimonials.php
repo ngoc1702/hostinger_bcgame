@@ -1,6 +1,6 @@
 <?php
 $pid          = get_the_ID();
-$title        = student_landing_get_field('student_testimonials_title', $pid, 'What our previous interns say about Student');
+$title        = student_landing_get_field('student_testimonials_title', $pid, 'Trusted by millions of users worldwide');
 $testimonials = student_landing_list('student_testimonials', student_landing_default_testimonials(), $pid);
 ?>
 
@@ -16,10 +16,10 @@ $testimonials = student_landing_list('student_testimonials', student_landing_def
 					<?php foreach ($testimonials as $index => $item) : ?>
 						<?php
 						$image       = $item['image'] ?? null;
-						$fallbacks   = array('student-mentor.png', 'student-program.png', 'student-hero.png');
+						$fallbacks   = array('hostinger-customer.png', 'hostinger-builder.png', 'hostinger-hero.png');
 						$fallback    = student_landing_default_image($fallbacks[$index % count($fallbacks)]);
 						$image_url   = student_landing_image_url($image, $fallback);
-						$image_alt   = student_landing_image_alt($image, $item['author'] ?? 'Student testimonial');
+						$image_alt   = student_landing_image_alt($image, $item['author'] ?? 'Hostinger customer');
 						$quote       = $item['quote'] ?? '';
 						$author      = $item['author'] ?? '';
 						$role        = $item['role'] ?? '';
@@ -46,7 +46,7 @@ $testimonials = student_landing_list('student_testimonials', student_landing_def
 			</div>
 
 			<?php if (count($testimonials) > 1) : ?>
-				<div class="student-testimonial__dots" role="tablist" aria-label="Testimonials">
+				<div class="student-testimonial__dots" role="tablist" aria-label="Customer testimonials">
 					<?php foreach ($testimonials as $index => $item) : ?>
 						<button class="<?php echo 0 === $index ? 'is-active' : ''; ?>" type="button" data-student-dot="<?php echo esc_attr($index); ?>">
 							<span class="screen-reader-text">Show testimonial <?php echo esc_html($index + 1); ?></span>
